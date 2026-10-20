@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="LinkUp brings people, conversations, moments and everyday journeys together.">
+  <title>LinkUp — Stay connected</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="LinkUp home"><span class="brand-mark">L</span><span>LinkUp</span></a>
+      <button class="profile-mini" aria-label="Current profile"><span class="avatar avatar-you">E</span><span><strong>Eric Ishimwe</strong><small>Your profile</small></span><span class="dots">•••</span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="feed"><span class="nav-icon">⌂</span> Home <span class="nav-count">1</span></button>
+        <button class="nav-item" data-view="moments"><span class="nav-icon">◉</span> Moments</button>
+        <button class="nav-item" data-view="messages"><span class="nav-icon">▤</span> Messages <span class="unread-dot"></span></button>
+        <button class="nav-item" data-view="transport"><span class="nav-icon">↗</span> Move & pay</button>
+        <button class="nav-item" data-view="saved"><span class="nav-icon">☆</span> Saved</button>
+      </nav>
+      <div class="sidebar-label">YOUR SPACE</div>
+      <button class="nav-item" data-view="profile"><span class="nav-icon">◎</span> My profile</button>
+      <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span> Settings</button>
+      <div class="sidebar-bottom"><div class="online-status"><i></i> All caught up</div><small>LinkUp connects your world.</small><small class="muted">Preview build · 0.1.0</small></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-brand brand" data-view="feed"><span class="brand-mark">L</span><span>LinkUp</span></button>
+        <div class="search-wrap"><span>⌕</span><input id="global-search" type="search" placeholder="Search people, posts and places" aria-label="Search LinkUp"><kbd>⌘ K</kbd></div>
+        <div class="top-actions"><button class="icon-button" id="theme-toggle" title="Toggle appearance" aria-label="Toggle appearance">☼</button><button class="icon-button notification-button" aria-label="Notifications">♧<i></i></button><span class="avatar avatar-you">E</span></div>
+      </header>
+
+      <div class="page-layout">
+        <section class="content-column">
+          <div class="welcome-row"><div><div class="eyebrow" id="page-eyebrow">YOUR COMMUNITY</div><h1 id="page-title">Good morning, Eric <span>✦</span></h1><p id="page-subtitle">Here’s what’s happening in your world.</p></div><button class="primary-button" id="create-post-top">＋ Create post</button></div>
+          <section class="view-panel" id="feed-view">
+            <div class="stories-heading"><h2>Moments</h2><button class="text-button" data-view="moments">See all <span>→</span></button></div>
+            <div class="stories" id="stories">
+              <button class="story add-story" id="add-story"><span class="story-circle add-circle">＋</span><span>Your moment</span></button>
+              <button class="story"><span class="story-circle story-one"><b>JM</b><i></i></span><span>Jean M.</span></button>
+              <button class="story"><span class="story-circle story-two"><b>AK</b><i></i></span><span>Anne K.</span></button>
+              <button class="story"><span class="story-circle story-three"><b>DN</b><i></i></span><span>David N.</span></button>
+              <button class="story"><span class="story-circle story-four"><b>CM</b><i></i></span><span>Chantal</span></button>
+              <button class="story"><span class="story-circle story-five"><b>PK</b><i></i></span><span>Patrick</span></button>
+            </div>
+            <div class="composer card"><span class="avatar avatar-you">E</span><button class="composer-prompt" id="composer-prompt">What’s happening in your world, Eric?</button><button class="composer-media" id="composer-photo" title="Add a photo">▧</button><button class="primary-button compact" id="composer-share">Post</button></div>
+            <div class="feed-toolbar"><div><h2>Your feed</h2><p>Fresh updates from your circle</p></div><button class="filter-button" id="feed-filter">For you⌄</button></div>
+            <div id="posts-list" class="posts-list">
+              <article class="post card" data-search="jean mukamana community ideas building together">
+                <div class="post-header"><span class="avatar avatar-jean">JM</span><div class="post-author"><strong>Jean Mukamana <span class="verified">✓</span></strong><small>20 min ago · Kigali <span>·</span> <span class="public-icon">◎</span></small></div><button class="more-button" aria-label="More post options">•••</button></div>
+                <p class="post-copy">Great things happen when we share ideas and help each other grow. What’s one thing you’re learning this week?</p>
+                <div class="post-art community-art"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="community-art-copy"><span>GROW TOGETHER</span><strong>Small steps.<br>Shared progress.</strong><small>Good things start with connection.</small></div><span class="art-spark">✳</span></div>
+                <div class="post-stats"><span class="reaction-summary"><b>♥</b> <span class="like-count">24</span> reactions</span><span>8 comments · 3 shares</span></div>
+                <div class="post-actions"><button class="action-button like-button"><span>♡</span> Like</button><button class="action-button comment-button"><span>▢</span> Comment</button><button class="action-button share-button"><span>↗</span> Share</button></div>
+                <div class="comment-box hidden"><input placeholder="Write a thoughtful comment…" aria-label="Write a comment"><button class="text-button send-comment">Send</button></div>
+              </article>
+              <article class="post card" data-search="anne kayitesi coffee morning city moments">
+                <div class="post-header"><span class="avatar avatar-anne">AK</span><div class="post-author"><strong>Anne Kayitesi</strong><small>1 hr ago · Kigali <span>·</span> <span class="public-icon">◎</span></small></div><button class="more-button" aria-label="More post options">•••</button></div>
+                <p class="post-copy">Taking a moment to slow down, enjoy the morning, and appreciate the little things.</p>
+                <div class="post-art morning-art"><div class="sun"></div><div class="hill hill-one"></div><div class="hill hill-two"></div><div class="morning-caption"><span>A LITTLE REMINDER</span><strong>Make room<br>for the moment.</strong></div></div>
+                <div class="post-stats"><span class="reaction-summary"><b>♥</b> <span class="like-count">16</span> reactions</span><span>4 comments</span></div>
+                <div class="post-actions"><button class="action-button like-button"><span>♡</span> Like</button><button class="action-button comment-button"><span>▢</span> Comment</button><button class="action-button share-button"><span>↗</span> Share</button></div>
+                <div class="comment-box hidden"><input placeholder="Write a thoughtful comment…" aria-label="Write a comment"><button class="text-button send-comment">Send</button></div>
+              </article>
+            </div>
+            <div id="empty-search" class="empty-state hidden"><strong>No matches found</strong><p>Try another name, post, or place.</p></div>
+          </section>
+
+          <section class="view-panel hidden" id="moments-view"><div class="section-heading"><div><h2>Moments</h2><p>Quick updates from people in your circle.</p></div><button class="primary-button" id="moment-create">＋ Add moment</button></div><div class="moment-grid" id="moment-grid"><div class="moment-tile moment-a"><span class="moment-person">JM · 12 min</span><strong>Little wins add up.</strong></div><div class="moment-tile moment-b"><span class="moment-person">AK · 25 min</span><strong>Morning views.</strong></div><div class="moment-tile moment-c"><span class="moment-person">DN · 1 hr</span><strong>Keep learning.</strong></div><div class="moment-tile moment-d"><span class="moment-person">CM · 2 hr</span><strong>Good people, good days.</strong></div></div></section>
+
+          <section class="view-panel hidden" id="messages-view"><div class="section-heading"><div><h2>Messages</h2><p>Keep your conversations moving.</p></div><button class="primary-button" id="new-message">＋ New message</button></div><div class="messages-layout card"><div class="conversation-list"><label class="conversation-search"><span>⌕</span><input id="conversation-search" placeholder="Search conversations"></label><button class="conversation active" data-contact="Jean Mukamana"><span class="avatar avatar-jean">JM</span><span><strong>Jean Mukamana</strong><small>Are we still meeting this week?</small></span><time>9:42</time></button><button class="conversation" data-contact="Anne Kayitesi"><span class="avatar avatar-anne">AK</span><span><strong>Anne Kayitesi</strong><small>Thanks for sharing that!</small></span><time>Yesterday</time></button><button class="conversation" data-contact="David Niyonsenga"><span class="avatar avatar-david">DN</span><span><strong>David Niyonsenga</strong><small>Sent a photo</small></span><time>Mon</time></button></div><div class="chat-panel"><div class="chat-head"><span class="avatar avatar-jean">JM</span><div><strong id="chat-contact-name">Jean Mukamana</strong><small><i></i> Active recently</small></div><button class="more-button">•••</button></div><div class="chat-messages" id="chat-messages"><div class="chat-date">TODAY</div><div class="message received">Hey Eric! How’s your week going?<small>9:38</small></div><div class="message sent">It’s going well, working on a new project.<small>9:40</small></div><div class="message received">Are we still meeting this week?<small>9:42</small></div></div><form class="message-compose" id="message-form"><input id="message-input" placeholder="Write a message…" autocomplete="off" required><button class="primary-button compact" type="submit">Send ↗</button></form></div></div></section>
+
+          <section class="view-panel hidden" id="transport-view"><div class="section-heading"><div><h2>Move & pay</h2><p>Plan a journey and keep travel details in one place.</p></div><span class="feature-tag">TRAVEL</span></div><div class="transport-hero"><div><span class="eyebrow">YOUR NEXT JOURNEY</span><h2>Where are you<br>heading today?</h2><p>Search routes, compare departure times, and plan your trip.</p></div><div class="route-illustration">↗</div></div><form class="trip-search card" id="trip-form"><label>From<input id="trip-from" placeholder="e.g. Kigali" required></label><button type="button" class="swap-button" id="swap-route" aria-label="Swap locations">⇅</button><label>To<input id="trip-to" placeholder="e.g. Huye" required></label><label>Travel date<input id="trip-date" type="date" required></label><button class="primary-button" type="submit">Search trips ↗</button></form><div id="trip-results" class="trip-results hidden"></div><div class="travel-notice"><span>ⓘ</span><p><strong>Travel planning preview</strong><br>Trip search and payment are demonstration interfaces. No live routes, tickets, or payments are processed.</p></div><div class="section-heading saved-heading"><div><h2>Travel tools</h2><p>Everything you need before you go.</p></div></div><div class="travel-tools"><button class="travel-tool" data-travel-tool="tickets"><span>▤</span><strong>My tickets</strong><small>Keep bookings together</small></button><button class="travel-tool" data-travel-tool="payments"><span>↔</span><strong>Payments</strong><small>Review travel payments</small></button><button class="travel-tool" data-travel-tool="routes"><span>⌖</span><strong>Saved routes</strong><small>Quick access to journeys</small></button></div></section>
+
+          <section class="view-panel hidden" id="saved-view"><div class="section-heading"><div><h2>Saved posts</h2><p>Things you want to come back to.</p></div></div><div id="saved-list" class="posts-list"><div class="empty-state"><strong>No saved posts yet</strong><p>Use the ••• menu on a post to save it here.</p></div></div></section>
+          <section class="view-panel hidden" id="profile-view"><div class="profile-cover"><div class="profile-cover-pattern"></div></div><div class="profile-summary card"><span class="avatar avatar-you profile-avatar">E</span><div><h2>Eric Ishimwe</h2><p>Building ideas, learning every day, staying connected.</p><small>Rwanda · Joined LinkUp</small></div><button class="outline-button" id="edit-profile">Edit profile</button></div><div class="profile-stats"><div><strong id="profile-post-count">0</strong><small>Posts shared</small></div><div><strong>128</strong><small>Connections</small></div><div><strong>36</strong><small>Following</small></div></div><div class="card profile-about"><h3>About</h3><p>LinkUp is your space for conversations, moments, and everyday connections.</p></div></section>
+          <section class="view-panel hidden" id="settings-view"><div class="section-heading"><div><h2>Settings</h2><p>Manage your LinkUp experience.</p></div></div><div class="settings-list card"><label><span><strong>Appearance</strong><small>Choose light or dark mode</small></span><button class="outline-button" id="settings-theme">Toggle theme</button></label><label><span><strong>Notifications</strong><small>In-app notification previews</small></span><input type="checkbox" checked></label><label><span><strong>Privacy</strong><small>Demo profile is visible in this preview only</small></span><span class="feature-tag">PREVIEW</span></label><label><span><strong>Data and security</strong><small>Authentication and server storage are not configured yet</small></span><span class="status-pending">Setup needed</span></label></div></section>
+        </section>
+
+        <aside class="right-column">
+          <div class="right-card card"><div class="right-card-heading"><h3>People you may know</h3><button class="more-button">•••</button></div><div class="suggestion"><span class="avatar avatar-david">DN</span><div><strong>David Niyonsenga</strong><small>12 mutual connections</small></div><button class="follow-button">＋</button></div><div class="suggestion"><span class="avatar avatar-chantal">CM</span><div><strong>Chantal M.</strong><small>8 mutual connections</small></div><button class="follow-button">＋</button></div><div class="suggestion"><span class="avatar avatar-patrick">PK</span><div><strong>Patrick K.</strong><small>5 mutual connections</small></div><button class="follow-button">＋</button></div><button class="text-button see-more" id="see-people">See more people →</button></div>
+          <div class="right-card card"><div class="right-card-heading"><h3>Trending in your circle</h3><span class="trend-spark">↗</span></div><button class="trend-item"><small>COMMUNITY · TRENDING</small><strong>#BuildTogether</strong><span>128 posts this week</span></button><button class="trend-item"><small>LEARNING · POPULAR</small><strong>#LearningEveryDay</strong><span>84 posts this week</span></button><button class="trend-item"><small>RWANDA · LOCAL</small><strong>#KigaliLife</strong><span>62 posts this week</span></button></div>
+          <div class="right-card transport-mini"><div class="mini-icon">↗</div><div><strong>Going somewhere?</strong><p>Find a route and plan your next trip.</p><button class="text-button" data-view="transport">Explore travel tools →</button></div></div>
+          <footer class="site-footer"><span>About · Help · Privacy · Terms</span><span>© 2026 LinkUp</span><span>Made to bring people closer.</span></footer>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="post-dialog" class="modal"><form method="dialog" id="post-form"><div class="modal-header"><h2 id="post-dialog-title">Create a post</h2><button class="close-modal" aria-label="Close">×</button></div><div class="modal-user"><span class="avatar avatar-you">E</span><div><strong>Eric Ishimwe</strong><small>◎ Anyone</small></div></div><textarea id="post-text" placeholder="What would you like to share?" rows="5" required></textarea><div class="modal-footer"><span>Share a moment with your community</span><button class="primary-button" type="submit">Publish post</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
