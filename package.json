@@ -1,10 +1,15 @@
 {
   "name": "linkup-social-platform",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "LinkUp social connection platform prototype",
+  "description": "LinkUp social connection platform prototype and API foundation",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "start": "npx serve .",
-    "test": "node --check app.js"
+    "start": "npm run start:web",
+    "start:web": "npx serve .",
+    "start:api": "node backend/server.js",
+    "test": "node --test"
   }
 }

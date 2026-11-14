@@ -6,46 +6,61 @@ Repository: [ishimwee514-hue/LinkUp](https://github.com/ishimwee514-hue/LinkUp)
 
 ## What is included
 
-- Responsive website interface for desktop, tablet, and mobile browsers.
-- Social feed with sample posts, a post composer, likes, comment input, and saved-post preview.
-- Moments/story views and people suggestions.
-- Messaging interface with local-only demonstration messages.
-- Move & pay travel section with a trip-search preview.
-- Profile, settings, light/dark appearance, and search interactions.
-- Product architecture, feature checklist, and development phases in `docs/`.
+- Responsive browser interface for desktop, tablet and mobile browsers.
+- Social feed, moments, messaging preview, travel preview, profile and settings.
+- Initial Node.js API foundation with a health endpoint.
+- Automated Node.js tests and a GitHub Actions check workflow.
+- Product, architecture, security and infrastructure documentation.
 
-## Run locally
+## Run the website
 
-This is a static front-end prototype; no build step is required.
-
-1. Download or clone the repository.
-2. Open `index.html` in a browser, or run a static server:
+The current website is a static front-end prototype:
 
 ```bash
-npx serve .
+npm run start:web
 ```
 
-The optional `npm test` script checks JavaScript syntax with Node.js.
+## Run the API foundation
+
+Use Node.js 20 or newer:
+
+```bash
+cp .env.example .env
+npm run start:api
+```
+
+Then open `http://localhost:4000/api/health`.
+
+## Run checks
+
+```bash
+npm test
+```
 
 ## Current limitations
 
-This is **not yet a production social network**. The current demo does not include real account registration/login, a database, durable post storage, real-time message delivery, image/video uploads, live transport schedules, seat reservations, ticket issuance, or payment processing. Demo content and actions are local to the browser. No real payments are taken.
+This is **not yet a production social network**. The browser interface still uses demonstration data. The new API only provides a health check; there is no authentication, database connection, persistent posts, real-time messaging, calls, file uploads, live transport inventory, ticketing, payment processing or production monitoring.
 
-See [Feature checklist](docs/FEATURES.md) and [Architecture and product plan](docs/ARCHITECTURE.md) for the scope and next steps.
+See:
+- [Feature checklist](docs/FEATURES.md)
+- [Architecture plan](docs/ARCHITECTURE.md)
+- [Security plan](docs/SECURITY.md)
+- [Infrastructure requirements](docs/INFRASTRUCTURE.md)
 
-## Planned product versions
+## Product versions
 
-1. Website accessible in Chrome and other modern browsers.
-2. Android app.
-3. iOS app.
+1. Website for Chrome and other modern browsers.
+2. Android application.
+3. iOS application.
 
-All clients should ultimately use a shared, secure backend and API. Backend services, mobile apps, automated integration tests, and production deployment still need implementation.
+All clients are intended to use the same backend API and account system. The mobile application projects and production infrastructure still need to be built and configured.
 
 ## Technology
 
-- HTML, CSS, and vanilla JavaScript for the current interface.
-- Future direction: React Native for mobile clients, shared API services, a relational database, secure media storage, and a payment provider integration.
+- Current website: HTML, CSS and vanilla JavaScript.
+- API foundation: Node.js built-in HTTP modules.
+- Planned data store: managed PostgreSQL.
+- Planned media storage: private object storage.
+- Mobile direction: a shared React Native client approach, subject to implementation planning.
 
-## License
-
-No license has been added yet. Ask the repository owner to choose a license before permitting reuse by others.
+No license has been added. Choose a license before permitting reuse by others.
