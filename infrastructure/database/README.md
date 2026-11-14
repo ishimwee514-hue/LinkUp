@@ -1,24 +1,7 @@
 # Database
 
-## Recommended direction
+PostgreSQL stores identity, profiles, privacy settings, sessions and audit events. The first migration is migrations/001_core_identity.sql.
 
-Use managed PostgreSQL as the primary relational database. It supports the relationships and transactions needed for accounts, social content, conversations, and later transport bookings.
+Apply it by setting DATABASE_URL and running npm install followed by npm run db:migrate. The migration runner records versions and applies each SQL migration transactionally.
 
-## Initial entities to design
-
-- users and profiles
-- sessions and trusted devices
-- privacy settings and blocks
-- posts, comments, reactions and saved items
-- follows/friendships
-- conversations, members and messages
-- media metadata and access permissions
-- audit events and moderation reports
-
-Travel bookings and seat holds will need database transactions and constraints to prevent two users booking the same seat.
-
-## Not provisioned yet
-
-There is no database server, schema, migration history, backup schedule or connection secret in this repository. Those must be configured before persistent user data is implemented.
-
-Never commit a real database URL or password. Use a secret manager in hosted environments.
+For production, use managed PostgreSQL with TLS, automated backups, tested restores, least-privilege credentials and network restrictions. Keep the connection string in the deployment secret manager, never in Git or browser code. No database instance is provisioned by this repository.

@@ -1,39 +1,17 @@
-# LinkUp API foundation
+# LinkUp API
 
-This folder contains the first backend foundation. It currently uses Node.js built-in modules, so there are no third-party runtime dependencies.
+## Endpoints
+- GET /api/health — process health.
+- GET /api/ready — database readiness.
+- POST /api/auth/register — create an account and profile.
+- POST /api/auth/login — authenticate and issue an HttpOnly session cookie.
+- POST /api/auth/logout — revoke the current session.
+- GET /api/me — return the authenticated user's basic profile.
 
-## Run locally
+## Local setup
+Use Node.js 20+ and PostgreSQL 15+. Create a local database, copy .env.example to .env, set DATABASE_URL and APP_ORIGIN, then run npm install, npm run db:migrate and npm run start:api.
 
-Use Node.js 20 or newer:
+## Security boundaries
+Passwords use Node scrypt. Raw session tokens are issued only in HttpOnly, SameSite=Lax cookies; only SHA-256 token digests are stored. Cookies use Secure in production. Set APP_ORIGIN to the exact website origin.
 
-```bash
-cp .env.example .env
-npm run start:api
-```
-
-The API listens on port 4000 by default. Check it at:
-
-```
-http://localhost:4000/api/health
-```
-
-## Current scope
-
-- A minimal HTTP server.
-- A health endpoint for deployment checks.
-- Basic response security headers.
-- A test suite using Node's built-in test runner.
-
-This is not yet an application API. It has no user accounts, database, sessions, posts, messages, uploads, payment endpoints, or production-grade security controls. Do not send real user information to it.
-
-## Next backend milestones
-
-1. Select and provision PostgreSQL.
-2. Add schema migrations and a data-access layer.
-3. Integrate a maintained authentication provider/library.
-4. Add server-side authorization and request validation.
-5. Implement social features behind authenticated API routes.
-6. Add private media storage and background processing.
-7. Add rate limiting, monitoring, audit events, and operational runbooks.
-
-Do not add credentials to source files. Use local ignored `.env` files for development and the hosting provider's secret manager for deployment.
+The in-memory login limiter is only a single-process safeguard, not a distributed production rate limiter. Before public launch, add email verification, password reset, MFA/passkeys, session-management UI, a shared rate-limit store, security-event logging and independent security review. This is an initial foundation, not a complete production identity service.
